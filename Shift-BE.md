@@ -1,5 +1,6 @@
 ## Add shift
 Request on "/shift/add" needs to contain following payload: `{ date, type, username }`
+
 Key - meaning:
 * date - date of shift
 * type - which kind of shift (dayShift, nightShift, booked, leave)
