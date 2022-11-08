@@ -10,8 +10,9 @@ Send this payload to BE for registration ("/user/signup"):
     birthday
 }
 `
+
 Object keys need to be named exactly as stated before, after colon add value (i.e `username: formValue.username`).
-Signup return new User object.
+Signup returns new User object.
 
 ## Login
 Send this payload to BE for login ("/user/login"):
@@ -21,6 +22,7 @@ Send this payload to BE for login ("/user/login"):
     password
 }
 `
+
 Object keys need to be named exactly as stated before. Login return jwt token.
 
 ## All
