@@ -1,5 +1,5 @@
 ## Register
-Send this payload to BE for registration ("/signup"):
+Send this payload to BE for registration ("/user/signup"):
 `
 {
     username,
@@ -14,7 +14,7 @@ Object keys need to be named exactly as stated before, after colon add value (i.
 Signup return new User object.
 
 ## Login
-Send this payload to BE for login ("/login"):
+Send this payload to BE for login ("/user/login"):
 `
 {
     username,
@@ -24,4 +24,4 @@ Send this payload to BE for login ("/login"):
 Object keys need to be named exactly as stated before. Login return jwt token.
 
 ## All
-Request to "/all" returns all active users (not logically deleted).
+Request to "/user/all" returns all active users (not logically deleted).
