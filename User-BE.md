@@ -22,3 +22,6 @@ Send this payload to BE for login ("/login"):
 }
 `
 Object keys need to be named exactly as stated before. Login return jwt token.
+
+## All
+Request to "/all" returns all active users (not logically deleted).
