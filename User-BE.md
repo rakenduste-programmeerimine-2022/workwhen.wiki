@@ -11,7 +11,7 @@ Send this payload to BE for registration ("/user/signup"):
 }
 `
 
-Object keys need to be named exactly as stated before, after colon add value (i.e `username: formValue.username`).
+Object keys need to be named exactly as stated above, after colon add value (i.e `username: formValue.username`).
 Signup returns new User object.
 
 ## Login
